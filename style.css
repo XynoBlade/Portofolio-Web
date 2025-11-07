@@ -1,0 +1,96 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    /* width: 100%;
+    height: 100%; */
+    background-color: #F3F3E0;
+    font-family: "Josefin Sans", "Montserrat";
+}
+
+header{
+    width: 100%;
+    height: 30%;
+    background-color: #27548A;
+    display: flex;
+    flex-direction: row;
+    border-radius: 0 0 15px 15px;
+    box-shadow: black 0 0 15px ;
+}
+
+header .profilePic{
+    width: 30%;
+    height: 80%;
+    background-color: beige;
+    margin: auto;
+    margin-left: 35px;
+    border-radius: 15px;
+}
+
+header .profileInfo{
+    width: 70%;
+    height: 100%;
+    background-color: #DDA853;
+    margin: auto;
+    margin-left: 35px;
+    border-radius: 15px 0 15px 15px;
+}
+
+nav{
+    width: 100%;
+    height: 7%;
+    background-color: #183B4E;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+nav li{
+    margin: 35px;
+    text-decoration: none;
+    list-style-type: none;
+    font-size: 20px;
+    color: white;
+}
+
+section{
+    width: 98%;
+    height: 100%;
+    background-color: #DDA853;
+    display: flex;
+    flex-direction: column;
+    border-radius: 30px;
+    margin: auto;
+    margin-top: 50px;
+    outline: 10px solid #27548A;
+}
+
+.portOne{
+    width: 95%;
+    height: 500px;
+    display: flex;
+    flex-direction: row;
+    background-color: #27548A;
+    margin: auto;
+    margin-top: 30px;
+    outline: 10px solid #183B4E;
+    border-radius: 30px;
+    box-shadow: black 0 0 15px;
+}
+
+.portOne .img{
+    width: 40%;
+    height: 100%;
+    background-color: #F3F3E0;
+    border-radius: 30px;
+
+}
+
+.portOne .info{
+    width: 60%;
+    height: 100%;
+    background-color: #27548A;
+    border-radius: 30px;
+}
